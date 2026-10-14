@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEMAF — Laboratório de Estudos e Projetos em Manejo Florestal</title>
+<meta name="description" content="LEMAF — Laboratório de Estudos e Projetos em Manejo Florestal, Departamento de Ciências Florestais, Universidade Federal de Lavras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  ONDE COLOCAR IMAGENS (procure por "SUBSTITUIR" neste arquivo):
+  1) Logo do laboratório  -> dentro de <a class="brand"> no cabeçalho
+  2) Fotos da equipe      -> dentro de cada <div class="team-avatar">
+  Basta trocar o <div class="... -placeholder">...</div> por:
+  <img src="caminho-da-imagem.jpg" alt="Descrição da imagem">
+-->
+
+<header class="site-header">
+  <div class="container">
+    <a href="#inicio" class="brand">
+      <!-- SUBSTITUIR: logo do laboratório. Troque este bloco por <img src="logo-lemaf.png" alt="Logo LEMAF"> -->
+      <span class="brand-logo-placeholder" aria-hidden="true">LOGO</span>
+      <span class="brand-text">
+        <span class="brand-mark">LEMAF</span>
+        <span class="brand-sub">DCF · UFLA</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-principal" id="nav-toggle-btn">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav-principal">
+      <a href="#sobre" data-nav>O Lemaf</a>
+      <a href="#areas" data-nav>Áreas de Atuação</a>
+      <a href="#projetos" data-nav>Projetos</a>
+      <a href="#dashboards" data-nav>Dashboards</a>
+      <a href="#noticias" data-nav>Notícias</a>
+      <a href="#equipe" data-nav>Equipe</a>
+      <a href="#contato" class="nav-cta" data-nav>Contato</a>
+    </nav>
+  </div>
+  <div class="scroll-progress" id="scroll-progress"></div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="eyebrow">Desde 2004 · UFLA</span>
+        <h1>Decisões florestais, apoiadas em dados.</h1>
+        <p class="lede">
+          O LEMAF conecta pesquisa, ensino e extensão em manejo florestal,
+          transformando dados de campo e de pesquisas públicas em
+          conhecimento aplicável ao setor florestal brasileiro.
+        </p>
+        <div class="hero-actions">
+          <a href="#dashboards" class="btn btn-primary">
+            Ver dashboards
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#sobre" class="btn btn-secondary">Conhecer o laboratório</a>
+        </div>
+        <div class="hero-mini-stats">
+          <div><strong data-count="360">0</strong><span>Artigos publicados</span></div>
+          <div><strong data-count="20">0</strong><span>Projetos realizados</span></div>
+          <div><strong data-count="997">0</strong><span>Alunos envolvidos</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <svg class="hero-rings" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de anéis de crescimento de uma árvore">
+          <circle cx="200" cy="200" r="30"  fill="none" stroke="#0A2540" stroke-width="2" opacity="0.9"/>
+          <circle cx="200" cy="200" r="52"  fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.85"/>
+          <circle cx="200" cy="200" r="76"  fill="none" stroke="#0A2540" stroke-width="2" opacity="0.7"/>
+          <circle cx="200" cy="200" r="103" fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.6"/>
+          <circle cx="200" cy="200" r="132" fill="none" stroke="#0A2540" stroke-width="2" opacity="0.5"/>
+          <circle cx="200" cy="200" r="163" fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.4"/>
+          <circle cx="200" cy="200" r="196" fill="none" stroke="#0A2540" stroke-width="2" opacity="0.3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES -->
+  <section>
+    <div class="container">
+      <div class="pillars">
+        <div class="pillar reveal">
+          <div class="pillar-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 10.5V16c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Ensino</h3>
+          <p>Formação de graduação e pós-graduação em manejo florestal, com participação direta em projetos de pesquisa aplicada.</p>
+        </div>
+        <div class="pillar reveal">
+          <div class="pillar-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Pesquisa</h3>
+          <p>Estudos em biometria, economia, colheita, sensoriamento remoto e planejamento florestal, com base em dados de campo e pesquisas públicas.</p>
+        </div>
+        <div class="pillar reveal">
+          <div class="pillar-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10.5A5.5 5.5 0 0112 5a5.5 5.5 0 017 5.5C19 16.5 12 21 12 21z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Extensão</h3>
+          <p>Parcerias com órgãos públicos, iniciativa privada e comunidade, levando os resultados da pesquisa ao setor florestal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section class="section-alt" id="sobre">
+    <div class="container about reveal">
+      <div>
+        <span class="section-tag">O Lemaf</span>
+        <h2>Quem somos</h2>
+      </div>
+      <div>
+        <p>
+          O Laboratório de Estudos e Projetos em Manejo Florestal (LEMAF) está
+          localizado no Departamento de Ciências Florestais da Universidade
+          Federal de Lavras (UFLA) desde 2004. A equipe desenvolve projetos de
+          pesquisa, extensão e produtos aplicados ao manejo florestal, com
+          parcerias em âmbito municipal, estadual, federal e internacional.
+        </p>
+        <span class="editable-note">Texto de apresentação — revisar e substituir pelo texto oficial do laboratório.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS DE ATUAÇÃO -->
+  <section id="areas">
+    <div class="container">
+      <span class="section-tag center">Especialidades</span>
+      <h2 class="center">Áreas de atuação</h2>
+      <p class="section-intro center">Clique em cada área para saber mais.</p>
+      <div class="areas-grid">
+        <button class="area-item reveal" type="button" data-area="biometria">
+          <span class="area-icon">🌱</span>
+          <h4>Biometria e Manejo Florestal</h4>
+          <p>Crescimento, produção e manejo de povoamentos.</p>
+        </button>
+        <button class="area-item reveal" type="button" data-area="economia">
+          <span class="area-icon">📊</span>
+          <h4>Economia Florestal</h4>
+          <p>Viabilidade econômica e indicadores do setor.</p>
+        </button>
+        <button class="area-item reveal" type="button" data-area="colheita">
+          <span class="area-icon">🚚</span>
+          <h4>Colheita e Transporte Florestal</h4>
+          <p>Planejamento operacional e logística.</p>
+        </button>
+        <button class="area-item reveal" type="button" data-area="planejamento">
+          <span class="area-icon">🧭</span>
+          <h4>Planejamento e Otimização Florestal</h4>
+          <p>Modelos de apoio à decisão de longo prazo.</p>
+        </button>
+        <button class="area-item reveal" type="button" data-area="sensoriamento">
+          <span class="area-icon">🛰️</span>
+          <h4>Sensoriamento Remoto e SIG</h4>
+          <p>Geotecnologias aplicadas ao monitoramento florestal.</p>
+        </button>
+        <button class="area-item reveal" type="button" data-area="inventario">
+          <span class="area-icon">🌲</span>
+          <h4>Inventário Florestal</h4>
+          <p>Levantamento e análise de recursos florestais.</p>
+        </button>
+      </div>
+      <p class="editable-note center">Texto de detalhamento de cada área — adicionar quando definido pelo laboratório.</p>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section-alt" id="projetos">
+    <div class="container">
+      <span class="section-tag">Em destaque</span>
+      <h2>Projetos</h2>
+      <div class="projects-grid">
+
+        <article class="project-card reveal featured">
+          <div class="project-card-body">
+            <span class="project-tag">Dados abertos</span>
+            <h3>Indicadores do setor florestal (PNAD Contínua)</h3>
+            <p>Dashboard interativo que traduz dados da PNAD Contínua em indicadores sociais e econômicos do setor florestal brasileiro.</p>
+            <a href="#dashboards" class="read-more">Ver dashboard <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-body">
+            <span class="project-tag">[Área]</span>
+            <h3>[Nome do projeto]</h3>
+            <p>[Texto editável: descreva aqui um projeto de pesquisa ou extensão em andamento no laboratório.]</p>
+            <a href="#" class="read-more">Saiba mais <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-body">
+            <span class="project-tag">[Área]</span>
+            <h3>[Nome do projeto]</h3>
+            <p>[Texto editável: descreva aqui outro projeto de pesquisa ou extensão em andamento no laboratório.]</p>
+            <a href="#" class="read-more">Saiba mais <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARDS -->
+  <section id="dashboards">
+    <div class="container">
+      <div class="dashboard-callout reveal">
+        <div>
+          <span class="section-tag on-dark">Painel interativo</span>
+          <h2>Explore os dados do setor florestal</h2>
+          <p>
+            Indicadores sociais e econômicos do setor florestal brasileiro,
+            extraídos da PNAD Contínua e organizados em um painel interativo
+            com filtros por ano, trimestre e estado.
+          </p>
+          <a href="https://pnadlemaf.shinyapps.io/indicadores-florestal-mg/" class="btn btn-primary on-dark" target="_blank" rel="noopener">Abrir dashboard</a>
+        </div>
+        <div class="dashboard-callout-visual" aria-hidden="true">
+          <div class="mock-bar" style="--h:38%"></div>
+          <div class="mock-bar" style="--h:62%"></div>
+          <div class="mock-bar" style="--h:48%"></div>
+          <div class="mock-bar" style="--h:80%"></div>
+          <div class="mock-bar" style="--h:55%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTATÍSTICAS -->
+  <section class="section-alt stats-section">
+    <div class="container">
+      <div class="stats">
+        <div class="reveal">
+          <div class="stat-number" data-count="360">0</div>
+          <div class="stat-label">Artigos publicados</div>
+        </div>
+        <div class="reveal">
+          <div class="stat-number" data-count="17">0</div>
+          <div class="stat-label">Livros publicados</div>
+        </div>
+        <div class="reveal">
+          <div class="stat-number" data-count="997">0</div>
+          <div class="stat-label">Alunos envolvidos</div>
+        </div>
+        <div class="reveal">
+          <div class="stat-number" data-count="20">0</div>
+          <div class="stat-label">Projetos realizados</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTÍCIAS -->
+  <section id="noticias">
+    <div class="container">
+      <span class="section-tag">Fique por dentro</span>
+      <h2>Últimas notícias</h2>
+      <div class="news-grid">
+        <article class="news-card reveal">
+          <div class="news-date">[Data]</div>
+          <h3>[Título da notícia]</h3>
+          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
+        </article>
+        <article class="news-card reveal">
+          <div class="news-date">[Data]</div>
+          <h3>[Título da notícia]</h3>
+          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
+        </article>
+        <article class="news-card reveal">
+          <div class="news-date">[Data]</div>
+          <h3>[Título da notícia]</h3>
+          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="section-alt" id="equipe">
+    <div class="container">
+      <span class="section-tag">Quem faz acontecer</span>
+      <h2>Equipe</h2>
+      <p class="section-intro">Fotos da equipe entram no lugar dos quadrados abaixo — substitua cada "SUBSTITUIR" por uma imagem.</p>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <!-- SUBSTITUIR: foto do(a) integrante. Troque por <img src="foto1.jpg" alt="Nome do integrante"> -->
+          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
+          <h4>[Nome]</h4>
+          <p>[Função / cargo]</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
+          <h4>[Nome]</h4>
+          <p>[Função / cargo]</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
+          <h4>[Nome]</h4>
+          <p>[Função / cargo]</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
+          <h4>[Nome]</h4>
+          <p>[Função / cargo]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="container contact-grid reveal">
+      <div>
+        <span class="section-tag on-dark">Fale com a gente</span>
+        <h2>Contato</h2>
+        <p>Campus da UFLA, Departamento de Ciências Florestais — Lavras, MG.</p>
+      </div>
+      <dl class="contact-info">
+        <div class="contact-row">
+          <dt>Telefone</dt>
+          <dd><a href="tel:+553538291700">(35) 3829-1700</a></dd>
+        </div>
+        <div class="contact-row">
+          <dt>E-mail</dt>
+          <dd><a href="mailto:lemaf@ufla.br">lemaf@ufla.br</a></dd>
+        </div>
+        <div class="contact-row">
+          <dt>Redes sociais</dt>
+          <dd class="social-links">
+            <a href="https://www.instagram.com/lemaf_ufla/">Instagram</a>
+            <a href="https://br.linkedin.com/company/lemaf---laborat-rio-de-estudos-e-projetos-em-manejo-florestal">LinkedIn</a>
+            <a href="https://www.youtube.com/@lemaf2012">YouTube</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="brand-mark">LEMAF</span>
+    <nav class="footer-links">
+      <a href="https://www.instagram.com/lemaf_ufla/">Instagram</a>
+      <a href="https://br.linkedin.com/company/lemaf---laborat-rio-de-estudos-e-projetos-em-manejo-florestal">LinkedIn</a>
+      <a href="https://www.youtube.com/@lemaf2012">YouTube</a>
+    </nav>
+    <a href="#inicio" class="back-to-top" aria-label="Voltar ao topo">↑</a>
+  </div>
+  <div class="footer-bottom">
+    Laboratório de Estudos e Projetos em Manejo Florestal — Departamento de Ciências Florestais, UFLA.
+  </div>
+</footer>
+
+<script>
+  // Menu mobile
+  var toggle = document.getElementById('nav-toggle-btn');
+  var nav = document.getElementById('nav-principal');
+  toggle.addEventListener('click', function () {
+    var aberto = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () { nav.classList.remove('is-open'); });
+  });
+
+  // Barra de progresso de leitura
+  var progress = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', function () {
+    var h = document.documentElement;
+    var pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    progress.style.width = pct + '%';
+  });
+
+  // Scroll-spy: destaca o link da seção visível
+  var navLinks = document.querySelectorAll('.nav a[data-nav]');
+  var sections = Array.from(navLinks).map(function (l) {
+    return document.querySelector(l.getAttribute('href'));
+  }).filter(Boolean);
+
+  var spyObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        var id = '#' + entry.target.id;
+        navLinks.forEach(function (l) {
+          l.classList.toggle('is-active', l.getAttribute('href') === id);
+        });
+      }
+    });
+  }, { rootMargin: '-45% 0px -45% 0px' });
+  sections.forEach(function (s) { spyObserver.observe(s); });
+
+  // Revelar elementos ao rolar a página
+  var revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+
+  // Contadores animados (hero + seção de estatísticas)
+  function animarContador(el) {
+    var alvo = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var duracao = 1200;
+    var inicio = null;
+    function passo(timestamp) {
+      if (!inicio) inicio = timestamp;
+      var progresso = Math.min((timestamp - inicio) / duracao, 1);
+      el.textContent = Math.floor(progresso * alvo);
+      if (progresso < 1) requestAnimationFrame(passo);
+      else el.textContent = alvo;
+    }
+    requestAnimationFrame(passo);
+  }
+  var countObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        animarContador(entry.target);
+        countObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('[data-count]').forEach(function (el) { countObserver.observe(el); });
+
+  // Áreas de atuação: destaca a área clicada (sem conteúdo extra por enquanto)
+  document.querySelectorAll('.area-item').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.area-item').forEach(function (b) { b.classList.remove('is-selected'); });
+      btn.classList.add('is-selected');
+    });
+  });
+</script>
+
+</body>
+</html>
