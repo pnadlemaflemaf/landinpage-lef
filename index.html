@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LEMAF — Laboratório de Estudos e Projetos em Manejo Florestal</title>
-<meta name="description" content="LEMAF — Laboratório de Estudos e Projetos em Manejo Florestal, Departamento de Ciências Florestais, Universidade Federal de Lavras.">
+<title>LEF — Laboratório de Economia Florestal | DCF, UFLA</title>
+<meta name="description" content="LEF — Laboratório de Economia Florestal, Departamento de Ciências Florestais, Universidade Federal de Lavras. Viabilidade de projetos, análise de risco, custos, receitas e otimização de ativos florestais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,21 +12,11 @@
 </head>
 <body>
 
-<!--
-  ONDE COLOCAR IMAGENS (procure por "SUBSTITUIR" neste arquivo):
-  1) Logo do laboratório  -> dentro de <a class="brand"> no cabeçalho
-  2) Fotos da equipe      -> dentro de cada <div class="team-avatar">
-  Basta trocar o <div class="... -placeholder">...</div> por:
-  <img src="caminho-da-imagem.jpg" alt="Descrição da imagem">
--->
-
 <header class="site-header">
   <div class="container">
     <a href="#inicio" class="brand">
-      <!-- SUBSTITUIR: logo do laboratório. Troque este bloco por <img src="logo-lemaf.png" alt="Logo LEMAF"> -->
-      <span class="brand-logo-placeholder" aria-hidden="true">LOGO</span>
       <span class="brand-text">
-        <span class="brand-mark">LEMAF</span>
+        <span class="brand-mark">LEF</span>
         <span class="brand-sub">DCF · UFLA</span>
       </span>
     </a>
@@ -34,11 +24,12 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="nav" id="nav-principal">
-      <a href="#sobre" data-nav>O Lemaf</a>
+      <a href="#sobre" data-nav>O Laboratório</a>
       <a href="#areas" data-nav>Áreas de Atuação</a>
       <a href="#projetos" data-nav>Projetos</a>
       <a href="#dashboards" data-nav>Dashboards</a>
-      <a href="#noticias" data-nav>Notícias</a>
+      <a href="#aplicativos" data-nav>Aplicativos</a>
+      <a href="#publicacoes" data-nav>Publicações</a>
       <a href="#equipe" data-nav>Equipe</a>
       <a href="#contato" class="nav-cta" data-nav>Contato</a>
     </nav>
@@ -52,36 +43,20 @@
   <section class="hero" id="inicio">
     <div class="container hero-grid">
       <div class="hero-text reveal">
-        <span class="eyebrow">Desde 2004 · UFLA</span>
-        <h1>Decisões florestais, apoiadas em dados.</h1>
+        <span class="eyebrow">LEF · DCF · UFLA</span>
+        <h1>Decisões florestais, apoiadas em economia.</h1>
         <p class="lede">
-          O LEMAF conecta pesquisa, ensino e extensão em manejo florestal,
-          transformando dados de campo e de pesquisas públicas em
-          conhecimento aplicável ao setor florestal brasileiro.
+          A floresta é capaz de produzir bens, serviços e lazer. O Laboratório
+          de Economia Florestal dá suporte às decisões econômico-financeiras
+          do manejo desses recursos, que são escassos, visando atender às
+          necessidades do consumo sustentável.
         </p>
         <div class="hero-actions">
-          <a href="#dashboards" class="btn btn-primary">
-            Ver dashboards
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
           <a href="#sobre" class="btn btn-secondary">Conhecer o laboratório</a>
-        </div>
-        <div class="hero-mini-stats">
-          <div><strong data-count="360">0</strong><span>Artigos publicados</span></div>
-          <div><strong data-count="20">0</strong><span>Projetos realizados</span></div>
-          <div><strong data-count="997">0</strong><span>Alunos envolvidos</span></div>
         </div>
       </div>
       <div class="hero-visual reveal">
-        <svg class="hero-rings" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de anéis de crescimento de uma árvore">
-          <circle cx="200" cy="200" r="30"  fill="none" stroke="#0A2540" stroke-width="2" opacity="0.9"/>
-          <circle cx="200" cy="200" r="52"  fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.85"/>
-          <circle cx="200" cy="200" r="76"  fill="none" stroke="#0A2540" stroke-width="2" opacity="0.7"/>
-          <circle cx="200" cy="200" r="103" fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.6"/>
-          <circle cx="200" cy="200" r="132" fill="none" stroke="#0A2540" stroke-width="2" opacity="0.5"/>
-          <circle cx="200" cy="200" r="163" fill="none" stroke="#2F6B4F" stroke-width="2" opacity="0.4"/>
-          <circle cx="200" cy="200" r="196" fill="none" stroke="#0A2540" stroke-width="2" opacity="0.3"/>
-        </svg>
+        <img class="hero-photo" src="img/predio-dcf.jpg" alt="Prédio do Departamento de Ciências Florestais (DCF), UFLA">
       </div>
     </div>
   </section>
@@ -102,7 +77,7 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
           <h3>Pesquisa</h3>
-          <p>Estudos em biometria, economia, colheita, sensoriamento remoto e planejamento florestal, com base em dados de campo e pesquisas públicas.</p>
+          <p>Estudos em viabilidade de projetos, análise de risco, custos e receitas, e otimização de ativos florestais, com base em dados de campo e pesquisas públicas.</p>
         </div>
         <div class="pillar reveal">
           <div class="pillar-icon">
@@ -119,18 +94,40 @@
   <section class="section-alt" id="sobre">
     <div class="container about reveal">
       <div>
-        <span class="section-tag">O Lemaf</span>
+        <span class="section-tag">O LEF</span>
         <h2>Quem somos</h2>
+        <div class="about-photo-wrap reveal">
+          <div class="about-photo-placeholder" aria-hidden="true"></div>
+          <!-- Para usar a foto: troque o <div class="about-photo-placeholder">...</div> acima por
+               <img class="about-photo" src="img/equipe.jpg" alt="Foto da equipe do LEF"> -->
+          <p class="photo-pending-note">Foto da equipe em breve.</p>
+        </div>
       </div>
       <div>
         <p>
-          O Laboratório de Estudos e Projetos em Manejo Florestal (LEMAF) está
-          localizado no Departamento de Ciências Florestais da Universidade
-          Federal de Lavras (UFLA) desde 2004. A equipe desenvolve projetos de
-          pesquisa, extensão e produtos aplicados ao manejo florestal, com
-          parcerias em âmbito municipal, estadual, federal e internacional.
+          O Laboratório de Economia Florestal (LEF) desenvolve atividades de
+          ensino, pesquisa e extensão voltadas à geração e disseminação de
+          conhecimentos na área de economia florestal, contribuindo para o
+          desenvolvimento científico e tecnológico e para o aprimoramento da
+          gestão e da tomada de decisão no setor florestal.
         </p>
-        <span class="editable-note">Texto de apresentação — revisar e substituir pelo texto oficial do laboratório.</span>
+        <p>
+          As atividades do laboratório abrangem temas como economia florestal,
+          avaliação econômica e financeira de projetos florestais, mercado e
+          comercialização de produtos florestais, gestão de riscos e
+          incertezas, modelagem econômica, custeio do ciclo de vida de
+          produtos florestais, avaliação do ciclo de vida social (ACV-S),
+          sustentabilidade econômica e social e tomada de decisão no setor
+          florestal.
+        </p>
+        <p>
+          Por meio de abordagens quantitativas, ferramentas de análise
+          econômica e metodologias de avaliação da sustentabilidade, o LEF
+          busca integrar as dimensões econômica, financeira e social,
+          contribuindo para o desenvolvimento de soluções e estratégias que
+          promovam a competitividade, a eficiência no uso dos recursos e a
+          sustentabilidade das atividades florestais.
+        </p>
       </div>
     </div>
   </section>
@@ -142,38 +139,32 @@
       <h2 class="center">Áreas de atuação</h2>
       <p class="section-intro center">Clique em cada área para saber mais.</p>
       <div class="areas-grid">
-        <button class="area-item reveal" type="button" data-area="biometria">
-          <span class="area-icon">🌱</span>
-          <h4>Biometria e Manejo Florestal</h4>
-          <p>Crescimento, produção e manejo de povoamentos.</p>
+        <button class="area-item reveal" type="button" data-area="viabilidade">
+          <span class="area-icon">📈</span>
+          <h4>Viabilidade de Projetos Florestais</h4>
+          <p>Análise econômico-financeira de empreendimentos florestais.</p>
         </button>
-        <button class="area-item reveal" type="button" data-area="economia">
-          <span class="area-icon">📊</span>
-          <h4>Economia Florestal</h4>
-          <p>Viabilidade econômica e indicadores do setor.</p>
+        <button class="area-item reveal" type="button" data-area="risco">
+          <span class="area-icon">⚖️</span>
+          <h4>Análise de Risco</h4>
+          <p>Avaliação de riscos em investimentos e manejo florestal.</p>
         </button>
-        <button class="area-item reveal" type="button" data-area="colheita">
-          <span class="area-icon">🚚</span>
-          <h4>Colheita e Transporte Florestal</h4>
-          <p>Planejamento operacional e logística.</p>
+        <button class="area-item reveal" type="button" data-area="custos">
+          <span class="area-icon">🧾</span>
+          <h4>Estruturação de Custos e Receitas</h4>
+          <p>Modelagem de custos e receitas de empreendimentos florestais.</p>
         </button>
-        <button class="area-item reveal" type="button" data-area="planejamento">
+        <button class="area-item reveal" type="button" data-area="otimizacao">
           <span class="area-icon">🧭</span>
-          <h4>Planejamento e Otimização Florestal</h4>
-          <p>Modelos de apoio à decisão de longo prazo.</p>
+          <h4>Otimização de Ativos Florestais</h4>
+          <p>Alocação eficiente de recursos e ativos florestais.</p>
         </button>
-        <button class="area-item reveal" type="button" data-area="sensoriamento">
-          <span class="area-icon">🛰️</span>
-          <h4>Sensoriamento Remoto e SIG</h4>
-          <p>Geotecnologias aplicadas ao monitoramento florestal.</p>
-        </button>
-        <button class="area-item reveal" type="button" data-area="inventario">
-          <span class="area-icon">🌲</span>
-          <h4>Inventário Florestal</h4>
-          <p>Levantamento e análise de recursos florestais.</p>
+        <button class="area-item reveal" type="button" data-area="mercado">
+          <span class="area-icon">🛒</span>
+          <h4>Estudos de Mercado e Consumo Sustentável</h4>
+          <p>Análise de mercado e demanda por produtos florestais.</p>
         </button>
       </div>
-      <p class="editable-note center">Texto de detalhamento de cada área — adicionar quando definido pelo laboratório.</p>
     </div>
   </section>
 
@@ -184,33 +175,45 @@
       <h2>Projetos</h2>
       <div class="projects-grid">
 
-        <article class="project-card reveal featured">
+        <article class="project-card reveal">
           <div class="project-card-body">
-            <span class="project-tag">Dados abertos</span>
-            <h3>Indicadores do setor florestal (PNAD Contínua)</h3>
-            <p>Dashboard interativo que traduz dados da PNAD Contínua em indicadores sociais e econômicos do setor florestal brasileiro.</p>
-            <a href="#dashboards" class="read-more">Ver dashboard <span aria-hidden="true">→</span></a>
+            <span class="project-tag">Desde 2024 · CNPq</span>
+            <h3>Viabilidade das plantações florestais de mogno-africano no Brasil</h3>
+            <p>Estudo do crescimento e da produtividade do mogno-africano no Brasil, com modelos de sítio e de crescimento individual e técnicas de inteligência artificial para apoiar decisões de manejo.</p>
           </div>
         </article>
 
         <article class="project-card reveal">
           <div class="project-card-body">
-            <span class="project-tag">[Área]</span>
-            <h3>[Nome do projeto]</h3>
-            <p>[Texto editável: descreva aqui um projeto de pesquisa ou extensão em andamento no laboratório.]</p>
-            <a href="#" class="read-more">Saiba mais <span aria-hidden="true">→</span></a>
+            <span class="project-tag">Desde 2024 · Fapemig</span>
+            <h3>Avaliação do Ciclo de Vida Social na carbonização de carvão vegetal</h3>
+            <p>Análise dos impactos sociais da produção de carvão vegetal para a siderurgia em Minas Gerais, com entrevistas a trabalhadores, comunidades locais e demais atores da cadeia produtiva.</p>
           </div>
         </article>
 
         <article class="project-card reveal">
           <div class="project-card-body">
-            <span class="project-tag">[Área]</span>
-            <h3>[Nome do projeto]</h3>
-            <p>[Texto editável: descreva aqui outro projeto de pesquisa ou extensão em andamento no laboratório.]</p>
-            <a href="#" class="read-more">Saiba mais <span aria-hidden="true">→</span></a>
+            <span class="project-tag">Desde 2020</span>
+            <h3>Otimização e planejamento da produção florestal</h3>
+            <p>Métodos para otimizar o planejamento de projetos florestais — roteirização, dimensionamento de estradas e pátios, programação da silvicultura e colheita, e modelos de apoio à decisão sob incerteza.</p>
           </div>
         </article>
 
+        <article class="project-card reveal">
+          <div class="project-card-body">
+            <span class="project-tag">Desde 2016</span>
+            <h3>Alocação de fomentos florestais sob condições de incerteza</h3>
+            <p>Uso de programação linear estocástica para direcionar estratégias de alocação de fomentos florestais, comparando modelos determinísticos e estocásticos para o abastecimento de madeira.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="team-subheading" id="aplicativos">Aplicativos</h3>
+      <div class="app-links">
+        <a href="https://mavigusach.shinyapps.io/edentree/" target="_blank" rel="noopener">Edentree</a>
+        <a href="https://lara-gualberto.shinyapps.io/analise-financeira/" target="_blank" rel="noopener">Análise Financeira</a>
+        <a href="https://lara-gualberto.shinyapps.io/deflao/" target="_blank" rel="noopener">Deflator</a>
       </div>
     </div>
   </section>
@@ -240,83 +243,138 @@
     </div>
   </section>
 
-  <!-- ESTATÍSTICAS -->
-  <section class="section-alt stats-section">
+  <!-- PUBLICAÇÕES -->
+  <section class="section-alt" id="publicacoes">
     <div class="container">
-      <div class="stats">
-        <div class="reveal">
-          <div class="stat-number" data-count="360">0</div>
-          <div class="stat-label">Artigos publicados</div>
-        </div>
-        <div class="reveal">
-          <div class="stat-number" data-count="17">0</div>
-          <div class="stat-label">Livros publicados</div>
-        </div>
-        <div class="reveal">
-          <div class="stat-number" data-count="997">0</div>
-          <div class="stat-label">Alunos envolvidos</div>
-        </div>
-        <div class="reveal">
-          <div class="stat-number" data-count="20">0</div>
-          <div class="stat-label">Projetos realizados</div>
-        </div>
-      </div>
+      <span class="section-tag">📄 Produção científica</span>
+      <h2>Publicações</h2>
+      <p>Seleção de artigos publicados em periódicos pela coordenadora do laboratório.</p>
+      <ul class="pub-list">
+        <li class="reveal">
+          <span class="pub-year">2026</span>
+          <span class="pub-text">RIBEIRO, A.; MAYRINCK, R. C.; OLIVEIRA, X. M. de; <strong>DELLU, C. S. J.</strong> et al. Form Factor Variability in <em>Khaya grandifoliola</em> Trees in Brazil: Implications for Accurate Volume Estimation. <em>Forests</em>, v. 17, p. 237, 2026.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2026</span>
+          <span class="pub-text">RIBEIRO, A.; MAYRINCK, R. C.; OLIVEIRA, X. M. de; <strong>DELLU, C. S. J.</strong> et al. Thinning intensity effects on diameter growth dynamics of African mahogany stands. <em>Cerne</em>, v. 32, p. e103651, 2026.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2025</span>
+          <span class="pub-text">MONTI, C. A. U.; GOMES, V. de S.; MACOO, S. J. et al.; <strong>SILVA, C. S. J.</strong>; GOMIDE, L. Optimization of queueing complexity in the forest transportation problem. <em>Cerne</em>, v. 31, p. e103392, 2025.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2025</span>
+          <span class="pub-text">CHAVES, M. V. G. S. et al.; <strong>SILVA, CAROLINA SOUZA JAROCHINSKI E.</strong> Edentree: a web application for optimal rotation age analysis. <em>Revista Árvore</em> (on-line), v. 49, p. 1-18, 2025.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2025</span>
+          <span class="pub-text">DE MELO, G. A.; PAES, T. F. A.; DA COSTA, J. S.; <strong>JAROCHINSKI E SILVA, C. S.</strong> et al. Optimizing forest sector performance based on life cycle cost analysis and real options. <em>Science of the Total Environment</em>, v. 988, p. 179675, 2025.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2025</span>
+          <span class="pub-text">LEITE E LOPES, I.; SOUSA DA MATA, A.; OLIVEIRA CASTRO, R. V. et al.; <strong>SOUZA JAROCHINSKI E SILVA, C.</strong>; GOMIDE, L. Applying complex network metrics to individual-tree diameter growth modeling. <em>iForest – Biogeosciences and Forestry</em>, v. 18, p. 176-185, 2025.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2023</span>
+          <span class="pub-text">LACERDA, T. H. S. et al.; <strong>SILVA, CAROLINA SOUZA JAROCHINSKI E.</strong>; GOMIDE, L. R. Multi-objective forest harvesting under sustainable and economic principles. <em>Journal of Forestry Research</em>, v. 1, p. 1-16, 2023.</span>
+        </li>
+        <li class="reveal">
+          <span class="pub-year">2023</span>
+          <span class="pub-text">FRANÇA, L. C. de J.; <strong>JAROCHINSKI E SILVA, C. S.</strong>; MUCIDA, D. P.; DA COSTA, J. S.; GOMIDE, L. R. Towards renewable energy projects under sustainable watersheds principles for forest biomass supply. <em>Biomass &amp; Bioenergy</em>, v. 176, p. 106916, 2023.</span>
+        </li>
+      </ul>
+      <p class="editable-note">Lista completa de publicações, orientações e projetos: <a href="http://lattes.cnpq.br/0534902162412931" target="_blank" rel="noopener">Currículo Lattes</a>.</p>
     </div>
   </section>
 
-  <!-- NOTÍCIAS -->
-  <section id="noticias">
-    <div class="container">
-      <span class="section-tag">Fique por dentro</span>
-      <h2>Últimas notícias</h2>
-      <div class="news-grid">
-        <article class="news-card reveal">
-          <div class="news-date">[Data]</div>
-          <h3>[Título da notícia]</h3>
-          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
-        </article>
-        <article class="news-card reveal">
-          <div class="news-date">[Data]</div>
-          <h3>[Título da notícia]</h3>
-          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
-        </article>
-        <article class="news-card reveal">
-          <div class="news-date">[Data]</div>
-          <h3>[Título da notícia]</h3>
-          <p>[Texto editável: um resumo curto da notícia ou do evento.]</p>
-        </article>
-      </div>
-    </div>
-  </section>
 
   <!-- EQUIPE -->
   <section class="section-alt" id="equipe">
     <div class="container">
       <span class="section-tag">Quem faz acontecer</span>
       <h2>Equipe</h2>
-      <p class="section-intro">Fotos da equipe entram no lugar dos quadrados abaixo — substitua cada "SUBSTITUIR" por uma imagem.</p>
+
+      <h3 class="team-subheading">Professoras</h3>
       <div class="team-grid">
-        <div class="team-card reveal">
-          <!-- SUBSTITUIR: foto do(a) integrante. Troque por <img src="foto1.jpg" alt="Nome do integrante"> -->
-          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
-          <h4>[Nome]</h4>
-          <p>[Função / cargo]</p>
+        <div class="team-card featured reveal">
+          <div class="team-avatar"><img src="img/coordenadora-carolina.jpg" alt="Foto de Carolina Souza Jarochinski Dellú"></div>
+          <h4>Carolina Souza Jarochinski Dellú</h4>
+          <p class="team-role">Coordenadora do LEF</p>
+          <p>Economia Florestal</p>
+          <div class="team-links">
+            <a href="mailto:carolina.jsilva@ufla.br">carolina.jsilva@ufla.br</a>
+            <a href="https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=1A9FFCE724400063FBA8EA9C147E060A#" target="_blank" rel="noopener">Currículo Lattes</a>
+          </div>
         </div>
         <div class="team-card reveal">
-          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
-          <h4>[Nome]</h4>
-          <p>[Função / cargo]</p>
+          <div class="team-avatar"><img src="img/jaqueline.jpg" alt="Foto de Jaqueline Severino da Costa"></div>
+          <h4>Jaqueline Severino da Costa</h4>
+          <p class="team-role">Professora</p>
+          <p>Doutorado em Economia Aplicada — Esalq/USP</p>
+          <p class="team-interests">Áreas de interesse: Inovação e Empreendedorismo, Agronegócio, Sustentabilidade, Economia do Bem-Estar.</p>
+          <div class="team-links">
+            <a href="http://lattes.cnpq.br/9364392921051567" target="_blank" rel="noopener">Currículo Lattes</a>
+          </div>
         </div>
-        <div class="team-card reveal">
-          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
-          <h4>[Nome]</h4>
-          <p>[Função / cargo]</p>
+      </div>
+
+      <h3 class="team-subheading">Membros atuais</h3>
+      <div class="team-subgroup">
+        <h4 class="team-subgroup-label">Pós-graduação</h4>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar"><img src="img/emily.jpg" alt="Foto de Emily"></div>
+            <h4>Emily</h4>
+            <span class="team-category-tag">Pós-graduação</span>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar"><img src="img/guilherme.jpg" alt="Foto de Guilherme"></div>
+            <h4>Guilherme</h4>
+            <span class="team-category-tag">Pós-graduação</span>
+          </div>
         </div>
-        <div class="team-card reveal">
-          <div class="team-avatar team-avatar-placeholder" aria-hidden="true">SUBSTITUIR<br>FOTO</div>
-          <h4>[Nome]</h4>
-          <p>[Função / cargo]</p>
+      </div>
+      <div class="team-subgroup">
+        <h4 class="team-subgroup-label">Graduação</h4>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar"><img src="img/lorenzo.jpg" alt="Foto de Lorenzo"></div>
+            <h4>Lorenzo</h4>
+            <span class="team-category-tag">Graduação</span>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar"><img src="img/brenna.jpg" alt="Foto de Brenna"></div>
+            <h4>Brenna</h4>
+            <span class="team-category-tag">Graduação</span>
+          </div>
         </div>
+      </div>
+
+      <h3 class="team-subheading">Alumni LEF</h3>
+      <div class="team-subgroup">
+        <h4 class="team-subgroup-label">Mestrado</h4>
+        <ul class="team-name-list">
+          <li>Lara Reis Gualberto</li>
+          <li>Gabriel Araújo Gonçalves</li>
+        </ul>
+      </div>
+      <div class="team-subgroup">
+        <h4 class="team-subgroup-label">Graduação (Iniciação Científica e TCC)</h4>
+        <ul class="team-name-list">
+          <li>Pedro Marques de Carvalho</li>
+          <li>Verônica Martins Figueiredo</li>
+          <li>Lara Reis Gualberto</li>
+          <li>Natália Ribeiro de Paula</li>
+          <li>Bruno Augusto Fonseca de Oliveira</li>
+          <li>Wigor Deivid de Melo Santos</li>
+          <li>Bruna Rodrigues Silva</li>
+          <li>Franciane de Fátima Lopes</li>
+          <li>Amanda Alves de Jong</li>
+          <li>Thalles Lorran Dias de Morais</li>
+          <li>Ana Cláudia Barros Modesto</li>
+          <li>Ana Carolina Cesar Ambrizi</li>
+          <li>Gabriel Teixeira Siqueira</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -331,20 +389,8 @@
       </div>
       <dl class="contact-info">
         <div class="contact-row">
-          <dt>Telefone</dt>
-          <dd><a href="tel:+553538291700">(35) 3829-1700</a></dd>
-        </div>
-        <div class="contact-row">
           <dt>E-mail</dt>
-          <dd><a href="mailto:lemaf@ufla.br">lemaf@ufla.br</a></dd>
-        </div>
-        <div class="contact-row">
-          <dt>Redes sociais</dt>
-          <dd class="social-links">
-            <a href="https://www.instagram.com/lemaf_ufla/">Instagram</a>
-            <a href="https://br.linkedin.com/company/lemaf---laborat-rio-de-estudos-e-projetos-em-manejo-florestal">LinkedIn</a>
-            <a href="https://www.youtube.com/@lemaf2012">YouTube</a>
-          </dd>
+          <dd><a href="mailto:carolina.jsilva@ufla.br">carolina.jsilva@ufla.br</a></dd>
         </div>
       </dl>
     </div>
@@ -354,16 +400,16 @@
 
 <footer class="site-footer">
   <div class="container">
-    <span class="brand-mark">LEMAF</span>
+    <span class="brand-mark">LEF</span>
     <nav class="footer-links">
-      <a href="https://www.instagram.com/lemaf_ufla/">Instagram</a>
-      <a href="https://br.linkedin.com/company/lemaf---laborat-rio-de-estudos-e-projetos-em-manejo-florestal">LinkedIn</a>
-      <a href="https://www.youtube.com/@lemaf2012">YouTube</a>
+      <a href="#sobre">O Laboratório</a>
+      <a href="#areas">Áreas de Atuação</a>
+      <a href="#contato">Contato</a>
     </nav>
     <a href="#inicio" class="back-to-top" aria-label="Voltar ao topo">↑</a>
   </div>
   <div class="footer-bottom">
-    Laboratório de Estudos e Projetos em Manejo Florestal — Departamento de Ciências Florestais, UFLA.
+    Laboratório de Economia Florestal — Departamento de Ciências Florestais, UFLA.
   </div>
 </footer>
 
