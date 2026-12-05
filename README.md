@@ -4,7 +4,7 @@ Landing page do LEMAF (Laboratório de Estudos e Projetos em Manejo
 Florestal — DCF/UFLA): página única em HTML/CSS puro (sem framework,
 sem build), com link para o dashboard de indicadores do setor florestal.
 
-**Dashboard:** https://pnadlemaf.shinyapps.io/indicadores-florestal-mg/
+**Dashboard:** https://pnadlemaf.shinyapps.io/InfoFlorestal/
 (código-fonte em https://github.com/pnadlemaflemaf/dashboard-setor-florestal)
 
 ---
